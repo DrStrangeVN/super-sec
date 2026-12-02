@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-02T15:05:18.835Z",
+  "engines": {
+    "appsec-audit": {
+      "type": "git",
+      "repo": "https://github.com/briiirussell/cybersecurity-skills.git",
+      "license": "MIT",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "b19875422c1388db8c14d91ba7c1f8343e98c48b",
+      "commitDate": "2026-11-18T17:15:36-08:00",
+      "fileCount": 268
+    },
+    "better-auth-sec": {
+      "type": "git",
+      "repo": "https://github.com/better-auth/skills.git",
+      "license": "NOASSERTION",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "20c9e88a5c007461a703f1c213572b073196113e",
+      "commitDate": "2026-09-01T09:22:31+09:00",
+      "fileCount": 1
+    },
+    "cybersec-pro": {
+      "type": "git",
+      "repo": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill.git",
+      "license": "NOASSERTION",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "fb94e127c936baef9d7ca345a64ec628b813a2c7",
+      "commitDate": "2026-12-01T22:33:32+07:00",
+      "fileCount": 81
+    },
+    "ecc-sec-hardening": {
+      "type": "git",
+      "repo": "https://github.com/affaan-m/ECC.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53",
+      "commitDate": "2026-11-19T20:13:45-05:00",
+      "fileCount": 1
+    },
+    "kali-pentest": {
+      "type": "git",
+      "repo": "https://github.com/x-glacier/kali-pentest.git",
+      "license": "Apache-2.0",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "43138c5eee3c30848f704301f834c2426940563d",
+      "commitDate": "2026-06-25T16:40:27+08:00",
+      "fileCount": 309
+    },
+    "trailofbits-sec": {
+      "type": "git",
+      "repo": "https://github.com/trailofbits/skills.git",
+      "license": "CC-BY-SA-4.0",
+      "entrySkill": "INDEX.md",
+      "branch": "main",
+      "sha": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "commitDate": "2026-11-12T12:48:47-05:00",
+      "fileCount": 157
+    },
+    "vibe-shield": {
+      "type": "git",
+      "repo": "https://github.com/avivgerz-hue/vibe-shield.git",
+      "license": "MIT",
+      "entrySkill": "SKILL.md",
+      "branch": "main",
+      "sha": "81cc23361ab7f147487ea68ba17bd6f23cbbade7",
+      "commitDate": "2026-11-17T12:25:59+01:00",
+      "fileCount": 3
+    }
+  },
+  "trackedRuntimes": {
+    "Anthropic-Cybersecurity-Skills": {
+      "repo": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills.git",
+      "branch": "main",
+      "role": "817 MITRE ATT&CK & NIST structured cybersecurity skills",
+      "sha": "54a798831d2266a3ca61ce68a7acb80b81160d57"
+    },
+    "ffuf": {
+      "repo": "https://github.com/ffuf/ffuf.git",
+      "branch": "master",
+      "role": "Fast web fuzzer for authorized endpoint discovery",
+      "sha": "8d65e0373e5f223530174e5694285af849770078"
+    },
+    "gitleaks": {
+      "repo": "https://github.com/gitleaks/gitleaks.git",
+      "branch": "master",
+      "role": "Git history & working tree secret leak scanner",
+      "sha": "5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c"
+    },
+    "mitmproxy": {
+      "repo": "https://github.com/mitmproxy/mitmproxy.git",
+      "branch": "main",
+      "role": "Interactive HTTPS API & mobile traffic inspector",
+      "sha": "a8e2fe536f4967c3a85c7cebe6fd8ff5953e938d"
+    },
+    "nmap": {
+      "repo": "https://github.com/nmap/nmap.git",
+      "branch": "master",
+      "role": "Authorized network service & port discovery",
+      "sha": "d9965ad9db62968ff7ae4c932d29376b8af4e4b4"
+    },
+    "nuclei": {
+      "repo": "https://github.com/projectdiscovery/nuclei.git",
+      "branch": "main",
+      "role": "Fast YAML-template vulnerability scanner",
+      "sha": "a8c88feb4a1c8e961b7902534ce3af97e9d524a4"
+    },
+    "redamon": {
+      "repo": "https://github.com/samugit83/redamon.git",
+      "branch": "master",
+      "role": "Open-source AI penetration testing attack-surface framework",
+      "sha": "6e906e80c8995215626c7ad353d94d0d00b1a992"
+    },
+    "semgrep": {
+      "repo": "https://github.com/semgrep/semgrep.git",
+      "branch": "develop",
+      "role": "Lightweight static analysis & custom AppSec rule engine",
+      "sha": "5a88dfb9531ba73375514bd8c3d1d2be4e0e6600"
+    },
+    "trivy": {
+      "repo": "https://github.com/aquasecurity/trivy.git",
+      "branch": "main",
+      "role": "Container, filesystem & dependency CVE/SBOM scanner",
+      "sha": "3af761efd6ae4d55c72ca4a1b3545d7bd99bc4c3"
+    },
+    "zap": {
+      "repo": "https://github.com/zaproxy/zaproxy.git",
+      "branch": "main",
+      "role": "OWASP DAST web scanner",
+      "sha": "42ccde2475b05f35867b1a44d7cc21dc2945474c"
+    }
+  }
+}

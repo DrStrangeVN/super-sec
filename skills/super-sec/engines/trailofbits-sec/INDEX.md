@@ -1,0 +1,16 @@
+# trailofbits-sec — Skill Index
+
+Upstream: https://github.com/trailofbits/skills.git
+
+Read **only** the specific `SKILL.md` needed for the current task.
+
+| Skill | Entry | Purpose |
+|---|---|---|
+| `agentic-actions-auditor` | [plugins/agentic-actions-auditor/skills/agentic-actions-auditor/SKILL.md](plugins/agentic-actions-auditor/skills/agentic-actions-auditor/SKILL.md) | Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and GitHub AI Inference. Detects attack vectors where attacker-controlled inpu |
+| `audit-context-building` | [plugins/audit-context-building/skills/audit-context-building/SKILL.md](plugins/audit-context-building/skills/audit-context-building/SKILL.md) | Understand a codebase before looking for bugs in it - what each function assumes, what it guarantees, and what it depends on elsewhere. Use when starting an audit, threat model, or architecture review on unfamiliar code, |
+| `burpsuite-project-parser` | [plugins/burpsuite-project-parser/skills/burpsuite-project-parser/SKILL.md](plugins/burpsuite-project-parser/skills/burpsuite-project-parser/SKILL.md) | Searches and explores Burp Suite project files (.burp) from the command line. Use when searching response headers or bodies with regex patterns, extracting security audit findings, dumping proxy history or site map data, |
+| `constant-time-analysis` | [plugins/constant-time-analysis/skills/constant-time-analysis/SKILL.md](plugins/constant-time-analysis/skills/constant-time-analysis/SKILL.md) | Detects timing side-channel vulnerabilities in cryptographic code. Use when implementing or reviewing crypto code, encountering division on secrets, secret-dependent branches, or constant-time programming questions in C, |
+| `cvss-scoring` | [plugins/cvss-scoring/skills/cvss-scoring/SKILL.md](plugins/cvss-scoring/skills/cvss-scoring/SKILL.md) | Produces CVSS v4.0 vector strings from plain-text vulnerability descriptions by systematically evaluating base metrics. Use when scoring a vulnerability, generating a CVSS vector, or estimating severity. |
+| `differential-review` | [plugins/differential-review/skills/differential-review/SKILL.md](plugins/differential-review/skills/differential-review/SKILL.md) | Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame for context, calculates blast radius by counting callers, checks test coverage of modified code, and g |
+| `entry-point-analyzer` | [plugins/entry-point-analyzer/skills/entry-point-analyzer/SKILL.md](plugins/entry-point-analyzer/skills/entry-point-analyzer/SKILL.md) | Analyzes smart contract codebases to identify state-changing entry points for security auditing. Detects externally callable functions that modify state, categorizes them by access level (public, admin, role-restricted,  |
+| `firebase-apk-scanner` | [plugins/firebase-apk-scanner/skills/firebase-apk-scanner/SKILL.md](plugins/firebase-apk-scanner/skills/firebase-apk-scanner/SKILL.md) | Scans Android APKs for Firebase security misconfigurations including open databases, storage buckets, authentication issues, and exposed cloud functions. Use when analyzing APK files for Firebase vulnerabilities, perform |

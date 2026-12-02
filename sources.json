@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "enginesDir": "skills/super-sec/engines",
+  "lockFile": "sources.lock.json",
+  "watchFile": "UPSTREAM-WATCH.md",
+  "engines": {
+    "trailofbits-sec": {
+      "type": "git",
+      "repo": "https://github.com/trailofbits/skills.git",
+      "branch": "main",
+      "license": "CC-BY-SA-4.0",
+      "sparsePaths": [
+        "plugins/audit-context-building",
+        "plugins/differential-review",
+        "plugins/entry-point-analyzer",
+        "plugins/cvss-scoring",
+        "plugins/constant-time-analysis",
+        "plugins/burpsuite-project-parser",
+        "plugins/firebase-apk-scanner",
+        "plugins/agentic-actions-auditor"
+      ],
+      "copies": [{ "from": "plugins", "to": "plugins" }],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "cybersec-pro": {
+      "type": "git",
+      "repo": "https://github.com/Masriyan/Claude-Code-CyberSecurity-Skill.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": ["skills"],
+      "copies": [{ "from": "skills", "to": "skills" }],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "appsec-audit": {
+      "type": "git",
+      "repo": "https://github.com/briiirussell/cybersecurity-skills.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills"],
+      "copies": [{ "from": "skills", "to": "skills" }],
+      "generateIndex": true,
+      "entrySkill": "INDEX.md"
+    },
+    "kali-pentest": {
+      "type": "git",
+      "repo": "https://github.com/x-glacier/kali-pentest.git",
+      "branch": "main",
+      "license": "Apache-2.0",
+      "sparsePaths": ["kali-pentest"],
+      "copies": [{ "from": "kali-pentest", "to": "." }],
+      "entrySkill": "SKILL.md"
+    },
+    "vibe-shield": {
+      "type": "git",
+      "repo": "https://github.com/avivgerz-hue/vibe-shield.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": [".claude/skills"],
+      "copies": [
+        { "from": "SKILL.md", "to": "SKILL.md" },
+        { "from": ".claude/skills", "to": "skills" }
+      ],
+      "generateIndex": true,
+      "entrySkill": "SKILL.md"
+    },
+    "better-auth-sec": {
+      "type": "git",
+      "repo": "https://github.com/better-auth/skills.git",
+      "branch": "main",
+      "license": "NOASSERTION",
+      "sparsePaths": ["security"],
+      "copies": [{ "from": "security", "to": "." }],
+      "entrySkill": "SKILL.md"
+    },
+    "ecc-sec-hardening": {
+      "type": "git",
+      "repo": "https://github.com/affaan-m/ECC.git",
+      "branch": "main",
+      "license": "MIT",
+      "sparsePaths": ["skills/agent-security-hardening"],
+      "copies": [{ "from": "skills/agent-security-hardening", "to": "." }],
+      "entrySkill": "SKILL.md"
+    }
+  },
+  "trackedRuntimes": {
+    "nuclei": { "repo": "https://github.com/projectdiscovery/nuclei.git", "branch": "main", "role": "Fast YAML-template vulnerability scanner" },
+    "semgrep": { "repo": "https://github.com/semgrep/semgrep.git", "branch": "develop", "role": "Lightweight static analysis & custom AppSec rule engine" },
+    "gitleaks": { "repo": "https://github.com/gitleaks/gitleaks.git", "branch": "master", "role": "Git history & working tree secret leak scanner" },
+    "trivy": { "repo": "https://github.com/aquasecurity/trivy.git", "branch": "main", "role": "Container, filesystem & dependency CVE/SBOM scanner" },
+    "ffuf": { "repo": "https://github.com/ffuf/ffuf.git", "branch": "master", "role": "Fast web fuzzer for authorized endpoint discovery" },
+    "nmap": { "repo": "https://github.com/nmap/nmap.git", "branch": "master", "role": "Authorized network service & port discovery" },
+    "mitmproxy": { "repo": "https://github.com/mitmproxy/mitmproxy.git", "branch": "main", "role": "Interactive HTTPS API & mobile traffic inspector" },
+    "zap": { "repo": "https://github.com/zaproxy/zaproxy.git", "branch": "main", "role": "OWASP DAST web scanner" },
+    "Anthropic-Cybersecurity-Skills": { "repo": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills.git", "branch": "main", "role": "817 MITRE ATT&CK & NIST structured cybersecurity skills" },
+    "redamon": { "repo": "https://github.com/samugit83/redamon.git", "branch": "master", "role": "Open-source AI penetration testing attack-surface framework" }
+  }
+}
