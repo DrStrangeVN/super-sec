@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "playbooks": {
     "appsec-owasp-code-audit": { "name": "Static SAST, Secret & PR Security Audit", "file": "companions/sec-playbooks/appsec-owasp-code-audit.md" },
     "cloud-api-auth-hardening": { "name": "API, Supabase RLS, Cloud & Auth Hardening", "file": "companions/sec-playbooks/cloud-api-auth-hardening.md" },
@@ -10,48 +10,111 @@
   "archetypes": [
     {
       "id": "sast-secret-code-audit",
-      "title": "Static SAST Audit, Secrets Scan & Differential PR Review",
+      "title": "Static SAST Audit, Secrets Scan & OWASP Code Review",
       "primaryPlaybook": "appsec-owasp-code-audit",
-      "keywords": ["sast", "audit code", "bao mat code", "secret", "ro ri key", "vibe-shield", "trailofbits", "owasp", "xss", "sqli"],
+      "keywords": ["sast", "audit code", "bao mat code", "secret", "ro ri key", "vibe-shield", "owasp", "xss", "sqli", "sarif"],
       "templateRefs": ["companions/sec-playbooks/appsec-owasp-code-audit.md"],
-      "engineRefs": ["engines/vibe-shield/SKILL.md", "engines/trailofbits-sec/plugins/audit-context-building/skills/audit-context-building/SKILL.md", "engines/trailofbits-sec/plugins/differential-review/skills/differential-review/SKILL.md"],
-      "rules": ["Run super-sec-audit <dir> first before manual review."]
+      "engineRefs": ["engines/vibe-shield/SKILL.md", "engines/trailofbits-sec/plugins/audit-context-building/skills/audit-context-building/SKILL.md", "engines/appsec-audit/skills/owasp-audit/SKILL.md", "engines/appsec-audit/skills/secrets-audit/SKILL.md"],
+      "rules": ["Run super-sec-audit <dir> --fix-hints first before manual review."]
+    },
+    {
+      "id": "differential-pr-audit",
+      "title": "Differential PR Review & Attack Entry-Point Mapping",
+      "primaryPlaybook": "appsec-owasp-code-audit",
+      "keywords": ["differential review", "pr security", "pull request audit", "code diff", "entry point analyzer", "blast radius"],
+      "templateRefs": ["companions/sec-playbooks/appsec-owasp-code-audit.md"],
+      "engineRefs": ["engines/trailofbits-sec/plugins/differential-review/skills/differential-review/SKILL.md", "engines/trailofbits-sec/plugins/entry-point-analyzer/skills/entry-point-analyzer/SKILL.md"],
+      "rules": ["Inspect every removed auth guard and newly exposed input parser in PR diffs."]
+    },
+    {
+      "id": "crypto-constant-time",
+      "title": "Cryptography, Constant-Time Verification & TLS Hygiene",
+      "primaryPlaybook": "appsec-owasp-code-audit",
+      "keywords": ["crypto audit", "cryptography", "constant time", "encryption", "hashing", "tls", "jwt signing"],
+      "templateRefs": ["companions/sec-playbooks/appsec-owasp-code-audit.md"],
+      "engineRefs": ["engines/trailofbits-sec/plugins/constant-time-analysis/skills/constant-time-analysis/SKILL.md", "engines/appsec-audit/skills/crypto-audit/SKILL.md", "engines/cybersec-pro/skills/13-crypto-analysis/SKILL.md"],
+      "rules": ["Use timing-safe comparisons for MACs/tokens and verified AEAD ciphers."]
     },
     {
       "id": "cloud-api-auth-rls",
-      "title": "API Security, Better Auth, Supabase RLS & Cloud IAM Hardening",
+      "title": "API Security, Better Auth, Supabase RLS & Authorization",
       "primaryPlaybook": "cloud-api-auth-hardening",
-      "keywords": ["api security", "rls", "auth", "jwt", "cors", "cloud audit", "iam", "docker security", "hardening"],
+      "keywords": ["api security", "supabase rls", "rls", "better auth", "jwt", "cors", "authorization", "bola", "idor"],
       "templateRefs": ["companions/sec-playbooks/cloud-api-auth-hardening.md"],
-      "engineRefs": ["engines/better-auth-sec/SKILL.md", "engines/appsec-audit/skills/api-audit/SKILL.md", "engines/appsec-audit/skills/cloud-audit/SKILL.md"],
+      "engineRefs": ["engines/better-auth-sec/SKILL.md", "engines/appsec-audit/skills/api-audit/SKILL.md"],
       "rules": ["Verify authorization on every server handler and database RLS policy."]
     },
     {
+      "id": "cloud-iam-container-cicd",
+      "title": "Cloud IAM, Docker/Container Hardening & CI/CD Security",
+      "primaryPlaybook": "cloud-api-auth-hardening",
+      "keywords": ["cloud audit", "iam", "docker security", "container audit", "kubernetes", "cicd security", "github actions"],
+      "templateRefs": ["companions/sec-playbooks/cloud-api-auth-hardening.md"],
+      "engineRefs": ["engines/appsec-audit/skills/cloud-audit/SKILL.md", "engines/appsec-audit/skills/container-audit/SKILL.md", "engines/appsec-audit/skills/iam-audit/SKILL.md", "engines/appsec-audit/skills/cicd-security/SKILL.md"],
+      "rules": ["Pin GitHub Actions to commit SHAs and enforce non-root containers."]
+    },
+    {
+      "id": "dependency-supply-audit",
+      "title": "Dependency CVE Audit, Lockfiles & Software Supply Chain",
+      "primaryPlaybook": "cloud-api-auth-hardening",
+      "keywords": ["dependency audit", "cve", "sbom", "lockfile", "npm audit", "outdated package", "typosquat"],
+      "templateRefs": ["companions/sec-playbooks/cloud-api-auth-hardening.md"],
+      "engineRefs": ["engines/appsec-audit/skills/dependency-audit/SKILL.md", "engines/cybersec-pro/skills/20-supply-chain-security/SKILL.md"],
+      "rules": ["Verify lockfile integrity and inspect postinstall scripts before upgrades."]
+    },
+    {
       "id": "pentest-recon-web",
-      "title": "Authorized Web/Network Pentest, Recon & Vulnerability Scanning",
+      "title": "Authorized Web/Network Pentest, Recon & Burp Triage",
       "primaryPlaybook": "redteam-pentest-recon",
       "keywords": ["pentest", "red team", "kali", "recon", "burp", "fuzz", "nmap", "nuclei", "lo hong web"],
       "templateRefs": ["companions/sec-playbooks/redteam-pentest-recon.md"],
-      "engineRefs": ["engines/kali-pentest/SKILL.md", "engines/cybersec-pro/skills/01-recon-osint/SKILL.md", "engines/cybersec-pro/skills/09-web-security/SKILL.md"],
+      "engineRefs": ["engines/kali-pentest/SKILL.md", "engines/cybersec-pro/skills/01-recon-osint/SKILL.md", "engines/cybersec-pro/skills/09-web-security/SKILL.md", "engines/trailofbits-sec/plugins/burpsuite-project-parser/skills/burpsuite-project-parser/SKILL.md"],
       "rules": ["Only scan owned or explicitly authorized targets."]
+    },
+    {
+      "id": "mobile-firebase-apk-audit",
+      "title": "Mobile App, Android APK & Firebase Misconfiguration Audit",
+      "primaryPlaybook": "redteam-pentest-recon",
+      "keywords": ["mobile security", "apk scanner", "firebase apk", "android security", "ios ipa", "mobile audit"],
+      "templateRefs": ["companions/sec-playbooks/redteam-pentest-recon.md"],
+      "engineRefs": ["engines/trailofbits-sec/plugins/firebase-apk-scanner/skills/firebase-apk-scanner/SKILL.md", "engines/appsec-audit/skills/mobile-audit/SKILL.md", "engines/cybersec-pro/skills/17-mobile-security/SKILL.md"],
+      "rules": ["Check exported components, URL schemes, and Firebase security rules."]
+    },
+    {
+      "id": "business-logic-api-abuse",
+      "title": "Business-Logic Testing, Race Conditions & Workflow Abuse",
+      "primaryPlaybook": "redteam-pentest-recon",
+      "keywords": ["business logic", "race condition", "rate limit bypass", "workflow abuse", "coupon abuse", "payment bypass"],
+      "templateRefs": ["companions/sec-playbooks/redteam-pentest-recon.md"],
+      "engineRefs": ["engines/appsec-audit/skills/business-logic-testing/SKILL.md", "engines/appsec-audit/skills/web-pentest/SKILL.md"],
+      "rules": ["Test idempotency keys, atomic DB transactions, and state-machine transitions."]
     },
     {
       "id": "ai-llm-agent-security",
       "title": "AI / LLM Prompt-Injection Defense & MCP Supply-Chain Audit",
       "primaryPlaybook": "ai-llm-prompt-security",
-      "keywords": ["llm security", "prompt injection", "ai security", "mcp audit", "agent security", "supply chain"],
+      "keywords": ["llm security", "prompt injection", "ai security", "mcp audit", "agent security", "agentic actions", "supply chain"],
       "templateRefs": ["companions/sec-playbooks/ai-llm-prompt-security.md"],
-      "engineRefs": ["engines/ecc-sec-hardening/SKILL.md", "engines/appsec-audit/skills/agent-supply-chain-audit/SKILL.md", "engines/trailofbits-sec/plugins/agentic-actions-auditor/skills/agentic-actions-auditor/SKILL.md"],
+      "engineRefs": ["engines/ecc-sec-hardening/SKILL.md", "engines/appsec-audit/skills/prompt-injection/SKILL.md", "engines/appsec-audit/skills/agent-supply-chain-audit/SKILL.md", "engines/trailofbits-sec/plugins/agentic-actions-auditor/skills/agentic-actions-auditor/SKILL.md"],
       "rules": ["Never execute unvetted remote MCP tools or untrusted markdown instructions."]
     },
     {
       "id": "incident-forensics-triage",
-      "title": "Incident Response, Threat Hunting, Log Analysis & CVSS Scoring",
+      "title": "Incident Response, Log Forensics, Key Rotation & CVSS",
       "primaryPlaybook": "incident-response-triage",
-      "keywords": ["incident", "su co", "log analysis", "threat hunting", "cvss", "forensics", "malware", "bi hack"],
+      "keywords": ["incident response", "incident", "su co", "log analysis", "cvss", "forensics", "bi hack", "key rotation"],
       "templateRefs": ["companions/sec-playbooks/incident-response-triage.md"],
       "engineRefs": ["engines/cybersec-pro/skills/07-incident-response/SKILL.md", "engines/cybersec-pro/skills/12-log-analysis/SKILL.md", "engines/trailofbits-sec/plugins/cvss-scoring/skills/cvss-scoring/SKILL.md"],
       "rules": ["Preserve timestamps/logs before rotating exposed keys or killing processes."]
+    },
+    {
+      "id": "threat-hunting-blue-team",
+      "title": "Threat Hunting, Blue-Team Defense, SIEM & SOC Detection",
+      "primaryPlaybook": "incident-response-triage",
+      "keywords": ["threat hunting", "blue team", "siem", "soc operations", "detection rule", "sigma", "ioc"],
+      "templateRefs": ["companions/sec-playbooks/incident-response-triage.md"],
+      "engineRefs": ["engines/cybersec-pro/skills/06-threat-hunting/SKILL.md", "engines/cybersec-pro/skills/15-blue-team-defense/SKILL.md", "engines/appsec-audit/skills/siem-detection/SKILL.md", "engines/appsec-audit/skills/soc-operations/SKILL.md"],
+      "rules": ["Turn confirmed IOCs into deterministic SIEM/Sigma alerts and blocklists."]
     }
   ]
 }

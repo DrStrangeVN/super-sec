@@ -42,10 +42,17 @@ function runSelfTest(catalog) {
   for (const a of catalog.archetypes) for (const r of [...(a.templateRefs || []), ...(a.engineRefs || [])]) if (!fs.existsSync(path.join(SKILL_ROOT, r))) errs.push(`Missing ${r}`);
   const probes = [
     { query: "audit code SAST tìm rò rỉ secret key OWASP", expect: "sast-secret-code-audit" },
+    { query: "differential review PR security audit code diff", expect: "differential-pr-audit" },
+    { query: "crypto audit constant time encryption hashing TLS", expect: "crypto-constant-time" },
     { query: "kiểm tra bảo mật API Supabase RLS và JWT auth", expect: "cloud-api-auth-rls" },
+    { query: "cloud audit IAM container Docker security và CI/CD", expect: "cloud-iam-container-cicd" },
+    { query: "dependency audit CVE SBOM lockfile kiểm tra package", expect: "dependency-supply-audit" },
     { query: "pentest web bằng Kali và dò lỗ hổng Burp", expect: "pentest-recon-web" },
+    { query: "mobile security Firebase APK scanner Android iOS audit", expect: "mobile-firebase-apk-audit" },
+    { query: "business logic race condition payment bypass workflow abuse", expect: "business-logic-api-abuse" },
     { query: "audit bảo mật LLM prompt injection và MCP supply chain", expect: "ai-llm-agent-security" },
     { query: "xử lý sự cố bảo mật log analysis incident response CVSS", expect: "incident-forensics-triage" },
+    { query: "threat hunting blue team SIEM SOC detection rules", expect: "threat-hunting-blue-team" },
   ];
   for (const p of probes) {
     const out = recommend(catalog, p);

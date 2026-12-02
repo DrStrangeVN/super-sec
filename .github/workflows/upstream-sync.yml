@@ -1,0 +1,32 @@
+name: Upstream Sync
+on:
+  schedule:
+    - cron: "0 10 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Pull upstream engines & regenerate lockfile
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash scripts/update.sh --sync
+          node scripts/sync.mjs --validate
+          node scripts/recommend.mjs --self-test
+          node scripts/audit.mjs --self-test
+      - name: Commit & push if changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A
+            git commit -m "chore(sync): update upstream security engines"
+            git push
+          else
+            echo "No upstream changes."
+          fi

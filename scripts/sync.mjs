@@ -284,7 +284,7 @@ function validateRepo(manifest) {
     for (const e of errors) console.error(`  - ${e}`);
     process.exit(1);
   }
-  console.log(`Validation passed: core SKILL.md, overrides, 6 dev playbooks, T-App standards, catalog, lockfile, and ${Object.keys(manifest.engines).length} engines verified.`);
+  console.log(`Validation passed: core SKILL.md, overrides, 5 sec playbooks, audit CLI, catalog, lockfile, and ${Object.keys(manifest.engines).length} engines verified.`);
 }
 
 function main() {
