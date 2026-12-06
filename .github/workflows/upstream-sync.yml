@@ -26,7 +26,8 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git add -A
             git commit -m "chore(sync): update upstream security engines"
-            git push
+            git pull --rebase origin main || { git rebase --abort || true; exit 1; }
+            git push origin main
           else
             echo "No upstream changes."
           fi
