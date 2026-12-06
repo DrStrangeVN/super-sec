@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T15:05:18.835Z",
+  "updatedAt": "2026-12-06T07:48:42.839Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -28,9 +28,9 @@
       "license": "NOASSERTION",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "fb94e127c936baef9d7ca345a64ec628b813a2c7",
-      "commitDate": "2026-12-01T22:33:32+07:00",
-      "fileCount": 81
+      "sha": "47f4cbb03eb3fdd4142a4b9b67e77f90c6df985c02160c15b971297c978e44f1",
+      "commitDate": "2026-12-03T18:41:56+07:00",
+      "fileCount": 76
     },
     "ecc-sec-hardening": {
       "type": "git",
@@ -96,13 +96,13 @@
       "repo": "https://github.com/mitmproxy/mitmproxy.git",
       "branch": "main",
       "role": "Interactive HTTPS API & mobile traffic inspector",
-      "sha": "a8e2fe536f4967c3a85c7cebe6fd8ff5953e938d"
+      "sha": "96f268eeb1845a5d269a2081bcfb3bef34b438ac"
     },
     "nmap": {
       "repo": "https://github.com/nmap/nmap.git",
       "branch": "master",
       "role": "Authorized network service & port discovery",
-      "sha": "d9965ad9db62968ff7ae4c932d29376b8af4e4b4"
+      "sha": "f08261e38d4ae6c61279f816d123a8014ed06c88"
     },
     "nuclei": {
       "repo": "https://github.com/projectdiscovery/nuclei.git",
@@ -114,25 +114,25 @@
       "repo": "https://github.com/samugit83/redamon.git",
       "branch": "master",
       "role": "Open-source AI penetration testing attack-surface framework",
-      "sha": "6e906e80c8995215626c7ad353d94d0d00b1a992"
+      "sha": "bfa40dbe68e4504d3ea22113e8b258c237bd494b"
     },
     "semgrep": {
       "repo": "https://github.com/semgrep/semgrep.git",
       "branch": "develop",
       "role": "Lightweight static analysis & custom AppSec rule engine",
-      "sha": "5a88dfb9531ba73375514bd8c3d1d2be4e0e6600"
+      "sha": "f769b01a94fbe8cb4f71bc71a6590f37c0596b0a"
     },
     "trivy": {
       "repo": "https://github.com/aquasecurity/trivy.git",
       "branch": "main",
       "role": "Container, filesystem & dependency CVE/SBOM scanner",
-      "sha": "3af761efd6ae4d55c72ca4a1b3545d7bd99bc4c3"
+      "sha": "4670659fafa2770aa1b3d27e06b10cd4b3f175e9"
     },
     "zap": {
       "repo": "https://github.com/zaproxy/zaproxy.git",
       "branch": "main",
       "role": "OWASP DAST web scanner",
-      "sha": "42ccde2475b05f35867b1a44d7cc21dc2945474c"
+      "sha": "c59b316f021dc68a9e733a0903721b7c05864ed8"
     }
   }
 }
