@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:59:42.153Z",
+  "updatedAt": "2026-12-06T18:26:00.400Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -102,7 +102,7 @@
       "repo": "https://github.com/nmap/nmap.git",
       "branch": "master",
       "role": "Authorized network service & port discovery",
-      "sha": "f08261e38d4ae6c61279f816d123a8014ed06c88"
+      "sha": "049fc8a3ff9c36a6830f2edcc17f87bee7e9ae35"
     },
     "nuclei": {
       "repo": "https://github.com/projectdiscovery/nuclei.git",
