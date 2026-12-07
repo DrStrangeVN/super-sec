@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T18:26:00.400Z",
+  "updatedAt": "2026-12-07T23:28:52.629Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -96,7 +96,7 @@
       "repo": "https://github.com/mitmproxy/mitmproxy.git",
       "branch": "main",
       "role": "Interactive HTTPS API & mobile traffic inspector",
-      "sha": "96f268eeb1845a5d269a2081bcfb3bef34b438ac"
+      "sha": "69ae4b209a887454e16ad234ccfd712b7fdb1912"
     },
     "nmap": {
       "repo": "https://github.com/nmap/nmap.git",
@@ -126,13 +126,13 @@
       "repo": "https://github.com/aquasecurity/trivy.git",
       "branch": "main",
       "role": "Container, filesystem & dependency CVE/SBOM scanner",
-      "sha": "4670659fafa2770aa1b3d27e06b10cd4b3f175e9"
+      "sha": "568ebeb9094c910e0e80c329c5756434f248a97a"
     },
     "zap": {
       "repo": "https://github.com/zaproxy/zaproxy.git",
       "branch": "main",
       "role": "OWASP DAST web scanner",
-      "sha": "c59b316f021dc68a9e733a0903721b7c05864ed8"
+      "sha": "92ae1689dbee1588dae92e023a58ec1154dbf124"
     }
   }
 }
