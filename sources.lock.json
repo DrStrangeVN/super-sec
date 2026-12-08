@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T23:28:52.629Z",
+  "updatedAt": "2026-12-08T01:33:38.749Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -96,7 +96,7 @@
       "repo": "https://github.com/mitmproxy/mitmproxy.git",
       "branch": "main",
       "role": "Interactive HTTPS API & mobile traffic inspector",
-      "sha": "69ae4b209a887454e16ad234ccfd712b7fdb1912"
+      "sha": "ea511942c7c154cc50ea567546bc503ecac8684c"
     },
     "nmap": {
       "repo": "https://github.com/nmap/nmap.git",
