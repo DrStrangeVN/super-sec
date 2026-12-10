@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T21:40:05.836Z",
+  "updatedAt": "2026-12-10T00:29:28.833Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -114,25 +114,25 @@
       "repo": "https://github.com/samugit83/redamon.git",
       "branch": "master",
       "role": "Open-source AI penetration testing attack-surface framework",
-      "sha": "bfa40dbe68e4504d3ea22113e8b258c237bd494b"
+      "sha": "8960f819cdeb81c8b76ca6030e22f4520ccec5db"
     },
     "semgrep": {
       "repo": "https://github.com/semgrep/semgrep.git",
       "branch": "develop",
       "role": "Lightweight static analysis & custom AppSec rule engine",
-      "sha": "f769b01a94fbe8cb4f71bc71a6590f37c0596b0a"
+      "sha": "cab3591b5838867d870dc1c39023dd23b322e5af"
     },
     "trivy": {
       "repo": "https://github.com/aquasecurity/trivy.git",
       "branch": "main",
       "role": "Container, filesystem & dependency CVE/SBOM scanner",
-      "sha": "ad5e976ec4472948596b3fbc86a2603282e284c3"
+      "sha": "8149a26c14689a90903bf69c5b191583ff7f5cad"
     },
     "zap": {
       "repo": "https://github.com/zaproxy/zaproxy.git",
       "branch": "main",
       "role": "OWASP DAST web scanner",
-      "sha": "92ae1689dbee1588dae92e023a58ec1154dbf124"
+      "sha": "ee74190612c0f3b77278991ed14ef3f944be854e"
     }
   }
 }
