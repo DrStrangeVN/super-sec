@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T00:29:28.833Z",
+  "updatedAt": "2026-12-11T01:33:43.326Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -58,8 +58,8 @@
       "license": "CC-BY-SA-4.0",
       "entrySkill": "INDEX.md",
       "branch": "main",
-      "sha": "149d7b21f4067765b82e67029730b42d228ef4b4",
-      "commitDate": "2026-11-12T12:48:47-05:00",
+      "sha": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
+      "commitDate": "2026-12-10T08:01:04-05:00",
       "fileCount": 157
     },
     "vibe-shield": {
@@ -78,7 +78,7 @@
       "repo": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills.git",
       "branch": "main",
       "role": "817 MITRE ATT&CK & NIST structured cybersecurity skills",
-      "sha": "54a798831d2266a3ca61ce68a7acb80b81160d57"
+      "sha": "87435c9b130524649ac81fbc06a886d074600ba5"
     },
     "ffuf": {
       "repo": "https://github.com/ffuf/ffuf.git",
@@ -114,25 +114,25 @@
       "repo": "https://github.com/samugit83/redamon.git",
       "branch": "master",
       "role": "Open-source AI penetration testing attack-surface framework",
-      "sha": "8960f819cdeb81c8b76ca6030e22f4520ccec5db"
+      "sha": "a9476576fb2d2cc4c461f79405a1fcb10671cd27"
     },
     "semgrep": {
       "repo": "https://github.com/semgrep/semgrep.git",
       "branch": "develop",
       "role": "Lightweight static analysis & custom AppSec rule engine",
-      "sha": "cab3591b5838867d870dc1c39023dd23b322e5af"
+      "sha": "b4c8eefe0266a513f5e159ea8bd9ab8a9e7f8fef"
     },
     "trivy": {
       "repo": "https://github.com/aquasecurity/trivy.git",
       "branch": "main",
       "role": "Container, filesystem & dependency CVE/SBOM scanner",
-      "sha": "8149a26c14689a90903bf69c5b191583ff7f5cad"
+      "sha": "7856e2171f9101dd565c5569f465ad95038d0d85"
     },
     "zap": {
       "repo": "https://github.com/zaproxy/zaproxy.git",
       "branch": "main",
       "role": "OWASP DAST web scanner",
-      "sha": "ee74190612c0f3b77278991ed14ef3f944be854e"
+      "sha": "e2975f5376cfffc40f523f8a5bd9e946aee3f008"
     }
   }
 }
