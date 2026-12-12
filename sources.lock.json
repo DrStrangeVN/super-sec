@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T01:33:43.326Z",
+  "updatedAt": "2026-12-12T02:58:58.764Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -114,7 +114,7 @@
       "repo": "https://github.com/samugit83/redamon.git",
       "branch": "master",
       "role": "Open-source AI penetration testing attack-surface framework",
-      "sha": "a9476576fb2d2cc4c461f79405a1fcb10671cd27"
+      "sha": "29bce24f474244bea5dab0208ac6082fb9249302"
     },
     "semgrep": {
       "repo": "https://github.com/semgrep/semgrep.git",
@@ -126,7 +126,7 @@
       "repo": "https://github.com/aquasecurity/trivy.git",
       "branch": "main",
       "role": "Container, filesystem & dependency CVE/SBOM scanner",
-      "sha": "7856e2171f9101dd565c5569f465ad95038d0d85"
+      "sha": "775a5e4b4ce7cf30904ef7fda1ad0701be15d868"
     },
     "zap": {
       "repo": "https://github.com/zaproxy/zaproxy.git",
