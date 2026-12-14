@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T02:58:58.764Z",
+  "updatedAt": "2026-12-14T01:30:44.469Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -68,8 +68,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "81cc23361ab7f147487ea68ba17bd6f23cbbade7",
-      "commitDate": "2026-11-17T12:25:59+01:00",
+      "sha": "3d50b2f580ba5cc6e28c2220ff566bd38cc08d8f",
+      "commitDate": "2026-12-13T15:23:10+01:00",
       "fileCount": 3
     }
   },
