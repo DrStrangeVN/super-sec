@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T04:37:34.859Z",
+  "updatedAt": "2026-12-16T19:44:31.176Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -120,13 +120,13 @@
       "repo": "https://github.com/semgrep/semgrep.git",
       "branch": "develop",
       "role": "Lightweight static analysis & custom AppSec rule engine",
-      "sha": "b4c8eefe0266a513f5e159ea8bd9ab8a9e7f8fef"
+      "sha": "b311e7bbeed2ac31758514be1eaf4942242979ee"
     },
     "trivy": {
       "repo": "https://github.com/aquasecurity/trivy.git",
       "branch": "main",
       "role": "Container, filesystem & dependency CVE/SBOM scanner",
-      "sha": "70629ab3e877aeff2414aaea0bcb1f081f147e1d"
+      "sha": "cad0835b15600ae29551561b1a32386b457299f4"
     },
     "zap": {
       "repo": "https://github.com/zaproxy/zaproxy.git",
