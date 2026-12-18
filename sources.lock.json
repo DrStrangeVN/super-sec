@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T16:11:24.565Z",
+  "updatedAt": "2026-12-18T16:00:50.080Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "212717e508c9a0f30032cda16d192cc5c3fa976b",
-      "commitDate": "2026-12-17T04:53:14-05:00",
+      "sha": "f9e4626919db9630002f7f36bd5012960e059130",
+      "commitDate": "2026-12-18T10:58:37-05:00",
       "fileCount": 1
     },
     "kali-pentest": {
@@ -96,7 +96,7 @@
       "repo": "https://github.com/mitmproxy/mitmproxy.git",
       "branch": "main",
       "role": "Interactive HTTPS API & mobile traffic inspector",
-      "sha": "b2d225a7327a50f5794cbfc63b6d982656b35913"
+      "sha": "484d8a5b4f1354834435fcb6cb57e81d542a9e98"
     },
     "nmap": {
       "repo": "https://github.com/nmap/nmap.git",
@@ -120,13 +120,13 @@
       "repo": "https://github.com/semgrep/semgrep.git",
       "branch": "develop",
       "role": "Lightweight static analysis & custom AppSec rule engine",
-      "sha": "b311e7bbeed2ac31758514be1eaf4942242979ee"
+      "sha": "1ddf67633d7d8330ca701918e1904a750772017c"
     },
     "trivy": {
       "repo": "https://github.com/aquasecurity/trivy.git",
       "branch": "main",
       "role": "Container, filesystem & dependency CVE/SBOM scanner",
-      "sha": "ec07ddd21cbee1b5f1b0ff8ce028669d79660ac4"
+      "sha": "d44b6ba48c7fcb34d97fb7e79295697a1aab8678"
     },
     "zap": {
       "repo": "https://github.com/zaproxy/zaproxy.git",
