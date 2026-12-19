@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T16:00:50.080Z",
+  "updatedAt": "2026-12-19T15:16:49.697Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "f9e4626919db9630002f7f36bd5012960e059130",
-      "commitDate": "2026-12-18T10:58:37-05:00",
+      "sha": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
+      "commitDate": "2026-12-19T05:14:38-05:00",
       "fileCount": 1
     },
     "kali-pentest": {
@@ -114,7 +114,7 @@
       "repo": "https://github.com/samugit83/redamon.git",
       "branch": "master",
       "role": "Open-source AI penetration testing attack-surface framework",
-      "sha": "29bce24f474244bea5dab0208ac6082fb9249302"
+      "sha": "c0dc5f833dc84e791175e0072c5b0001efd95eb7"
     },
     "semgrep": {
       "repo": "https://github.com/semgrep/semgrep.git",
