@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T15:16:49.697Z",
+  "updatedAt": "2026-12-20T15:29:37.509Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "794513ac4b188d2bca645a9e44e258c89c8ba92e",
-      "commitDate": "2026-12-19T05:14:38-05:00",
+      "sha": "58749dcbb288910eafe63fe521fe4180beb05596",
+      "commitDate": "2026-12-20T10:03:28-05:00",
       "fileCount": 1
     },
     "kali-pentest": {
