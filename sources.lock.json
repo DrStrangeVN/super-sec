@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T15:29:37.509Z",
+  "updatedAt": "2026-12-21T19:37:59.261Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "58749dcbb288910eafe63fe521fe4180beb05596",
-      "commitDate": "2026-12-20T10:03:28-05:00",
+      "sha": "2cf567c031dc11b42375b90924b6bbeed6bed43e",
+      "commitDate": "2026-12-21T12:24:16-05:00",
       "fileCount": 1
     },
     "kali-pentest": {
@@ -102,7 +102,7 @@
       "repo": "https://github.com/nmap/nmap.git",
       "branch": "master",
       "role": "Authorized network service & port discovery",
-      "sha": "049fc8a3ff9c36a6830f2edcc17f87bee7e9ae35"
+      "sha": "690fc637e4e232837432caa43e2b92abdd1786ee"
     },
     "nuclei": {
       "repo": "https://github.com/projectdiscovery/nuclei.git",
@@ -126,13 +126,13 @@
       "repo": "https://github.com/aquasecurity/trivy.git",
       "branch": "main",
       "role": "Container, filesystem & dependency CVE/SBOM scanner",
-      "sha": "d44b6ba48c7fcb34d97fb7e79295697a1aab8678"
+      "sha": "86cdabeeda6557ee0625c6ed80e7ca87d67df2a3"
     },
     "zap": {
       "repo": "https://github.com/zaproxy/zaproxy.git",
       "branch": "main",
       "role": "OWASP DAST web scanner",
-      "sha": "ea2109e4aa064eaa201d8682f671721ae2a1b23a"
+      "sha": "216c97f29f64172e6a1bab79f92b45fce252abd3"
     }
   }
 }
