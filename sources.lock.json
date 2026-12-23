@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T17:20:38.303Z",
+  "updatedAt": "2026-12-23T16:57:57.291Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "40de59afeb0e345d880c9847ee7e4abaf77a918e",
-      "commitDate": "2026-12-22T06:17:20-05:00",
+      "sha": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+      "commitDate": "2026-12-23T07:51:01-05:00",
       "fileCount": 1
     },
     "kali-pentest": {
@@ -126,7 +126,7 @@
       "repo": "https://github.com/aquasecurity/trivy.git",
       "branch": "main",
       "role": "Container, filesystem & dependency CVE/SBOM scanner",
-      "sha": "a3fa59c31891884912704decc11aac0b09e19ab0"
+      "sha": "9d934e0de7e5dc30e6ae9512bbc7d2dd285c52d5"
     },
     "zap": {
       "repo": "https://github.com/zaproxy/zaproxy.git",
