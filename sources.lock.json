@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:57:57.291Z",
+  "updatedAt": "2026-12-24T16:57:12.621Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -126,7 +126,7 @@
       "repo": "https://github.com/aquasecurity/trivy.git",
       "branch": "main",
       "role": "Container, filesystem & dependency CVE/SBOM scanner",
-      "sha": "9d934e0de7e5dc30e6ae9512bbc7d2dd285c52d5"
+      "sha": "f698ead619065499739c2ee71d6dd648e958ff37"
     },
     "zap": {
       "repo": "https://github.com/zaproxy/zaproxy.git",
