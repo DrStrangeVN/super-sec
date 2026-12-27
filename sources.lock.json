@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T16:57:37.079Z",
+  "updatedAt": "2026-12-27T16:45:00.267Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -96,13 +96,13 @@
       "repo": "https://github.com/mitmproxy/mitmproxy.git",
       "branch": "main",
       "role": "Interactive HTTPS API & mobile traffic inspector",
-      "sha": "484d8a5b4f1354834435fcb6cb57e81d542a9e98"
+      "sha": "701873ff140b8ccc468512c849893312610271cd"
     },
     "nmap": {
       "repo": "https://github.com/nmap/nmap.git",
       "branch": "master",
       "role": "Authorized network service & port discovery",
-      "sha": "690fc637e4e232837432caa43e2b92abdd1786ee"
+      "sha": "8a229adbab13afbcbc0ccdc3d67091392ae92031"
     },
     "nuclei": {
       "repo": "https://github.com/projectdiscovery/nuclei.git",
