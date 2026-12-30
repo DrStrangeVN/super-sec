@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T17:39:15.889Z",
+  "updatedAt": "2026-12-30T17:24:31.185Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "b5aa19e15c8fd370319ea22f8d1104d42aa0af34",
-      "commitDate": "2026-12-28T19:17:44-05:00",
+      "sha": "e6e43109fa6c1226ccdfa479bb968d3fa311b21e",
+      "commitDate": "2026-12-30T11:17:00-05:00",
       "fileCount": 1
     },
     "kali-pentest": {
@@ -114,7 +114,7 @@
       "repo": "https://github.com/samugit83/redamon.git",
       "branch": "master",
       "role": "Open-source AI penetration testing attack-surface framework",
-      "sha": "f6ff42837386d9e33fb3d81f05fef7081b606f7b"
+      "sha": "00d4005daa25dbf332bf800aa110eee29b5caf48"
     },
     "semgrep": {
       "repo": "https://github.com/semgrep/semgrep.git",
@@ -126,7 +126,7 @@
       "repo": "https://github.com/aquasecurity/trivy.git",
       "branch": "main",
       "role": "Container, filesystem & dependency CVE/SBOM scanner",
-      "sha": "cbbf59b48a33dac5147ceee24c446b283a94d08c"
+      "sha": "acbef9ad6efb213b8e1851a54dc71d1418af9c92"
     },
     "zap": {
       "repo": "https://github.com/zaproxy/zaproxy.git",
