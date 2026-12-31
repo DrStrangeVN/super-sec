@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T17:24:31.185Z",
+  "updatedAt": "2026-12-31T17:38:33.439Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "e6e43109fa6c1226ccdfa479bb968d3fa311b21e",
-      "commitDate": "2026-12-30T11:17:00-05:00",
+      "sha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9",
+      "commitDate": "2026-12-31T03:51:19-05:00",
       "fileCount": 1
     },
     "kali-pentest": {
@@ -96,7 +96,7 @@
       "repo": "https://github.com/mitmproxy/mitmproxy.git",
       "branch": "main",
       "role": "Interactive HTTPS API & mobile traffic inspector",
-      "sha": "aea06609107f978d872edd366a91045879c50e24"
+      "sha": "abf5ac41a50f1e043e03b56ed019df5a8e283c11"
     },
     "nmap": {
       "repo": "https://github.com/nmap/nmap.git",
