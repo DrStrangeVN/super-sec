@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T17:38:33.439Z",
+  "updatedAt": "2027-01-01T17:51:16.450Z",
   "engines": {
     "appsec-audit": {
       "type": "git",
@@ -38,8 +38,8 @@
       "license": "MIT",
       "entrySkill": "SKILL.md",
       "branch": "main",
-      "sha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9",
-      "commitDate": "2026-12-31T03:51:19-05:00",
+      "sha": "d2ea884e813acaef74362f09a53f4a5d6626ecdd",
+      "commitDate": "2027-01-01T09:37:42-05:00",
       "fileCount": 1
     },
     "kali-pentest": {
@@ -96,7 +96,7 @@
       "repo": "https://github.com/mitmproxy/mitmproxy.git",
       "branch": "main",
       "role": "Interactive HTTPS API & mobile traffic inspector",
-      "sha": "abf5ac41a50f1e043e03b56ed019df5a8e283c11"
+      "sha": "42bdf41b5d9943fcdb984ad2c27b81fbf24a9fc8"
     },
     "nmap": {
       "repo": "https://github.com/nmap/nmap.git",
@@ -108,7 +108,7 @@
       "repo": "https://github.com/projectdiscovery/nuclei.git",
       "branch": "main",
       "role": "Fast YAML-template vulnerability scanner",
-      "sha": "a8c88feb4a1c8e961b7902534ce3af97e9d524a4"
+      "sha": "b19a6362516310aa8ae5992e90c2f2e46c50bc8d"
     },
     "redamon": {
       "repo": "https://github.com/samugit83/redamon.git",
@@ -132,7 +132,7 @@
       "repo": "https://github.com/zaproxy/zaproxy.git",
       "branch": "main",
       "role": "OWASP DAST web scanner",
-      "sha": "d80dc8a95205040c2a0bb78f8a8b6b0c99741ddf"
+      "sha": "dcb70a5a0d7385a7e06100139d6d6fcd8958a00e"
     }
   }
 }
